@@ -52,6 +52,18 @@ $("#theme").addEventListener("click", () => {
 systemDark.addEventListener("change", updateThemeButton);
 updateThemeButton();
 
+// ---------- Keep the address clean: scroll without adding "#projects" to it ----------
+const cleanAddress = () => {
+  if (location.hash) history.replaceState(null, "", location.pathname);
+};
+document.querySelectorAll('nav a, main a[href^="#"]').forEach((a) =>
+  a.addEventListener("click", (e) => {
+    e.preventDefault();
+    $(a.hash).scrollIntoView();
+    cleanAddress();
+  }));
+addEventListener("load", () => setTimeout(cleanAddress, 100));
+
 // ---------- Highlight the current section in the navigation ----------
 const links = [...document.querySelectorAll("nav a")];
 const sections = links.map((a) => $(a.hash));

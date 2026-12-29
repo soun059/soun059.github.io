@@ -8,23 +8,23 @@
 
 :root {
   color-scheme: light dark;
-  --primary: light-dark(#b0123a, #ffb2ba);
-  --on-primary: light-dark(#ffffff, #67001c);
-  --primary-container: light-dark(#ffd9dd, #8f0f30);
-  --on-primary-container: light-dark(#40000f, #ffd9dd);
-  --secondary-container: light-dark(#fbdbde, #5b3f43);
-  --on-secondary-container: light-dark(#2c1519, #ffd9dd);
-  --tertiary: light-dark(#2f6190, #a0cafd);
-  --tertiary-container: light-dark(#d1e4ff, #124974);
-  --on-tertiary-container: light-dark(#001d36, #d1e4ff);
-  --surface: light-dark(#fff8f7, #191112);
-  --surface-low: light-dark(#fff0f1, #22191a);
-  --surface-container: light-dark(#fceaeb, #261d1e);
-  --surface-high: light-dark(#f6e4e5, #312829);
-  --on-surface: light-dark(#22191a, #f0dedf);
-  --on-surface-variant: light-dark(#524345, #d7c1c3);
-  --outline: light-dark(#847375, #9f8c8e);
-  --outline-variant: light-dark(#d7c1c3, #524345);
+  --primary: light-dark(#006782, #5dd5fc);
+  --on-primary: light-dark(#ffffff, #003544);
+  --primary-container: light-dark(#b5ebff, #004e63);
+  --on-primary-container: light-dark(#001f29, #b5ebff);
+  --secondary-container: light-dark(#cbe7f3, #344a54);
+  --on-secondary-container: light-dark(#061e27, #cbe7f3);
+  --tertiary: light-dark(#3558a8, #b1c5ff);
+  --tertiary-container: light-dark(#d9e2ff, #1c4090);
+  --on-tertiary-container: light-dark(#001945, #d9e2ff);
+  --surface: light-dark(#f5fafd, #0f1417);
+  --surface-low: light-dark(#eef5f9, #171c1f);
+  --surface-container: light-dark(#e4eff4, #1b2124);
+  --surface-high: light-dark(#d8e6ec, #263034);
+  --on-surface: light-dark(#171c1f, #dee3e6);
+  --on-surface-variant: light-dark(#40484c, #c0c8cd);
+  --outline: light-dark(#70787d, #8a9297);
+  --outline-variant: light-dark(#c0c8cd, #40484c);
   --rail: 0px;
   --bar: 80px;
 }
@@ -119,8 +119,6 @@ nav a[aria-current] .pill { background: var(--primary); color: var(--on-primary)
 #home .tonal { background: var(--surface); color: var(--on-surface); }
 .art { width: 100%; max-width: 300px; margin-inline: auto; }
 .art svg { display: block; width: 100%; height: auto; }
-.spin { transform-origin: 250px 250px; animation: spin 90s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
 @media (min-width: 680px) {
   #home > div { grid-template-columns: 1.1fr 1fr; min-height: min(72vh, 620px); }
   .art { order: 2; max-width: 520px; }
