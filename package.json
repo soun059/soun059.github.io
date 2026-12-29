@@ -1,16 +1,9 @@
 {
-  "name": "my_portfolio_non_react",
-  "version": "1.0.0",
-  "description": "Responsive Portfolio using Scss and Html",
-  "main": "index.js",
-  "homepage":"https://soun059.github.io/my_portfolio/dist/index.html",
-  "dependencies": {
-    "node-sass": "^4.12.0"
-  },
-  "devDependencies": {},
-  "scripts": {
-    "sass": "node-sass -w scss/ -o dist/css/ --recursive"
-  },
+  "name": "my_portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Portfolio of Soujanna Dutta, in Material Design 3",
+  "homepage": "https://soun059.github.io/my_portfolio/",
   "author": "Soujanna Dutta",
   "license": "MIT"
 }

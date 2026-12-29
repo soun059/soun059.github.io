@@ -1,110 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <script src='https://kit.fontawesome.com/a076d05399.js'></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Soujanna Dutta | Developer portfolio</title>
+    <meta name="description" content="Soujanna Dutta is an engineer at Sage and a full stack developer working with React, Ruby on Rails, Java and Python.">
+    <meta property="og:title" content="Soujanna Dutta">
+    <meta property="og:description" content="Engineer at Sage and full stack developer.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="image/logo_small.jpg">
     <link rel="stylesheet" href="css/main.css">
-    <title>Document</title>
-</head>
-<body id="bg-image">
-    <div class="overlay"></div>
-    <header>
-        <div class="menu-btn">
-            <div class="btn-line"></div>
-            <div class="btn-line"></div>
-            <div class="btn-line"></div>
+    <script>
+      // Apply the saved theme before anything is drawn
+      try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+    </script>
+  </head>
+  <body>
+    <!-- Icons: Material Symbols (Apache 2.0) and Simple Icons (CC0) -->
+    <svg hidden>
+      <symbol id="i-arrow_outward" viewBox="0 -960 960 960"><path d="M654-658 263-267q-9 9-21 9t-21-9q-9-9-9-21t9-21l391-391H264q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h420q12.75 0 21.38 8.62Q714-742.75 714-730v420q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63-8.5-8.62-8.5-21.37v-348Z"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+      <symbol id="i-hackerrank" viewBox="0 0 24 24"><path d="M0 0v24h24V0zm9.95 8.002h1.805c.061 0 .111.05.111.111v7.767c0 .061-.05.111-.11.111H9.95c-.061 0-.111-.05-.111-.11v-2.87H7.894v2.87c0 .06-.05.11-.11.11H5.976a.11.11 0 01-.11-.11V8.112c0-.06.05-.11.11-.11h1.806c.061 0 .11.05.11.11v2.869H9.84v-2.87c0-.06.05-.11.11-.11zm2.999 0h5.778c.061 0 .111.05.111.11v7.767a.11.11 0 01-.11.112h-5.78a.11.11 0 01-.11-.11V8.111c0-.06.05-.11.11-.11z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+      <symbol id="i-bolt" viewBox="0 -960 960 960"><path d="M360-360H217q-18 0-26.5-16t2.5-31l338-488q8-11 20-15t24 1q12 5 19 16t5 24l-39 309h176q19 0 27 17t-4 32L388-66q-8 10-20.5 13T344-55q-11-5-17.5-16T322-95l38-265Z"/></symbol>
+      <symbol id="i-cast" viewBox="0 -960 960 960"><path d="M881-220q0 24.75-17.62 42.37Q845.75-160 821-160H626q-10.71 0-17.97-8.1-7.27-8.1-8.03-18.9-4-96-41-181t-98.57-151.13q-61.58-66.14-143.5-108.5Q235-670 140-680q-25-3-42-19.9-17-16.89-17-42 0-25.1 17.62-41.6T141-800h680q24.75 0 42.38 17.62Q881-764.75 881-740v520Zm-570.47 60q-11.73 0-20.53-7.33T279-187q-9-69-56.5-117.5T107-362q-11-2-18.5-11.05T81-393.69Q81-406 88.5-415q7.5-9 18.5-8 93 9 158 75.5T340-188q2 11.79-7.5 19.89Q323-160 310.53-160ZM471-160q-12 0-21-8t-10-20q-11-134-103.5-229T111-523q-13-1-21.5-10.05-8.5-9.06-8.5-21.13Q81-567 91.5-575.5T116-583q154.76 12.84 263.38 123.42T500-193q1 14-7.62 23.5-8.63 9.5-21.38 9.5Zm-352.14 0Q102-160 90.5-171.64T79-200.14Q79-217 90.64-228.5t28.5-11.5q16.86 0 28.36 11.64t11.5 28.5q0 16.86-11.64 28.36t-28.5 11.5Z"/></symbol>
+      <symbol id="i-code_blocks" viewBox="0 -960 960 960"><path d="m330-480 70-70q9-9 9-22t-9-22q-9-9-22-9t-22 9l-93 93q-5 5-7 10t-2 11q0 6 2 11t7 10l94 94q9 9 22 9t22-9q9-9 9-22t-9-22l-71-71Zm300 0-71 71q-9 9-9 22t9 22q9 9 22 9t22-9l94-94q5-5 7-10t2-11q0-6-2-11t-7-10l-94-94q-4-5-10-7t-12-2q-6 0-11.5 2t-10.5 7q-9 9-9 22t9 22l71 71ZM180-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h600q24 0 42 18t18 42v600q0 24-18 42t-42 18H180Z"/></symbol>
+      <symbol id="i-coronavirus" viewBox="0 -960 960 960"><path d="M450-80q-8 0-14-6t-6-14q0-8 6-14t14-6h10v-91q-45-5-85-21.5T303-276l-64 64 8 8q5 5 6.5 12.5T247-176q-6 6-14 6t-14-6l-43-42q-6-6-6-14t6-15q6-6 13.5-6t15.5 7l6 6 64-64q-26-33-42.5-72T211-460h-91v10q0 8-6 14t-14 6q-8 0-14-6t-6-14v-60q0-8 6-14t14-6q8 0 14 6t6 14v10h91q5-45 21.5-84t42.5-72l-64-64-7 7q-6 6-14 6t-14-6q-6-6-6-14.5t6-14.5l42-42q6-6 14.5-6t14.5 6q6 5 6 13.5t-6 13.5l-8 8 64 64q33-26 72-42.5t84-21.5v-91h-9q-8 0-14-6t-6-14q0-8 6-14t14-6h60q8 0 14 6t6 14q0 8-6 14t-14 6h-10v91q45 5 84 21.5t72 42.5l64-64-6-6q-7-6-7.5-14t6.5-15q6-6 14-6t14 6l44 44q6 6 5.5 13.5T784-713q-6 6-14 5t-15-7l-6-6-64 64q26 33 42.5 72.5T749-500h91v-10q0-8 6-14t14-6q8 0 14 6t6 14v60q0 8-6 14t-14 6q-8 0-14-6t-6-14v-10h-91q-5 45-21.5 84.5T685-303l64 64 7-7q6-6 14-6.5t14 5.5q6 6 6 14.5t-6 14.5l-42 42q-6 6-14.5 6t-14.5-6q-7-7-6-14.5t5-12.5l8-8-64-64q-33 26-72 43t-84 22v90h10q8 0 14 6t6 14q0 8-6 14t-14 6h-60Zm-40-250q12 0 21-9t9-21q0-12-9-21t-21-9q-12 0-21 9t-9 21q0 12 9 21t21 9Zm140 0q13 0 21.5-9t8.5-21q0-12-8.5-21t-21.5-9q-12 0-21 9t-9 21q0 12 9 21t21 9ZM340-450q13 0 21.5-9t8.5-21q0-12-8.5-21t-21.5-9q-12 0-21 9t-9 21q0 12 9 21t21 9Zm140 0q12 0 21-9t9-21q0-12-9-21t-21-9q-12 0-21 9t-9 21q0 12 9 21t21 9Zm140 0q13 0 21.5-9t8.5-21q0-12-8.5-21t-21.5-9q-12 0-21 9t-9 21q0 12 9 21t21 9ZM410-570q12 0 21-9t9-21q0-12-9-21t-21-9q-12 0-21 9t-9 21q0 12 9 21t21 9Zm140 0q13 0 21.5-9t8.5-21q0-12-8.5-21t-21.5-9q-12 0-21 9t-9 21q0 12 9 21t21 9Z"/></symbol>
+      <symbol id="i-dark_mode" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-135 79.5-229T408-830q20-5 34-1t22 15q8 10 7.5 25t-8.5 35q-9 23-14 47t-5 49q0 90 63 153t153 63q25 0 48.5-4.5T754-461q22-8 38-7t26 9q10 8 13 23t-2 36q-27 121-121 200.5T480-120Z"/></symbol>
+      <symbol id="i-dns" viewBox="0 -960 960 960"><path d="M286.88-717q-20.88 0-35.38 14.62-14.5 14.62-14.5 35.5 0 20.88 14.62 35.38 14.62 14.5 35.5 14.5 20.88 0 35.38-14.62 14.5-14.62 14.5-35.5 0-20.88-14.62-35.38-14.62-14.5-35.5-14.5Zm0 414q-20.88 0-35.38 14.62-14.5 14.62-14.5 35.5 0 20.88 14.62 35.38 14.62 14.5 35.5 14.5 20.88 0 35.38-14.62 14.5-14.62 14.5-35.5 0-20.88-14.62-35.38-14.62-14.5-35.5-14.5ZM154-839h651q16 0 25.5 9.5t9.5 25.81V-535q0 17.42-9.5 29.21T805-494H154q-15 0-24.5-11.79T120-535v-268.69q0-16.31 9.5-25.81T154-839Zm0 413h647q15 0 27 12.5t12 28.53V-121q0 20-12 30.5T801-80H159q-16 0-27.5-10.5T120-121v-263.97q0-16.03 9.5-28.53T154-426Z"/></symbol>
+      <symbol id="i-folder_open" viewBox="0 -960 960 960"><path d="M140-160q-23 0-41.5-18.5T80-220v-520q0-23 18.5-41.5T140-800h256q12 0 23.5 5t19.5 13l42 42h369q13 0 21.5 8.5T880-710q0 13-8.5 21.5T850-680H289q-57 0-103 28t-46 79v353l90-355q5-20 22-32.5t37-12.5h574q29 0 47.5 23t10.5 52l-88 339q-6 24-22 35t-41 11H140Z"/></symbol>
+      <symbol id="i-groups" viewBox="0 -960 960 960"><path d="M30-240q-12.75 0-21.37-8.63Q0-257.25 0-270v-23q0-38.57 41.5-62.78Q83-380 150.38-380q12.16 0 23.39.5t22.23 2.15q-8 17.35-12 35.17-4 17.81-4 37.18v65H30Zm240 0q-12.75 0-21.37-8.63Q240-257.25 240-270v-35q0-32 17.5-58.5T307-410q32-20 76.5-30t96.5-10q53 0 97.5 10t76.5 30q32 20 49 46.5t17 58.5v35q0 12.75-8.62 21.37Q702.75-240 690-240H270Zm510 0v-65q0-19.86-3.5-37.43T765-377.27q11-1.73 22.17-2.23 11.17-.5 22.83-.5 67.5 0 108.75 23.77T960-293v23q0 12.75-8.62 21.37Q942.75-240 930-240H780ZM149.57-410q-28.57 0-49.07-20.56Q80-451.13 80-480q0-29 20.56-49.5Q121.13-550 150-550q29 0 49.5 20.5t20.5 49.93q0 28.57-20.5 49.07T149.57-410Zm660 0q-28.57 0-49.07-20.56Q740-451.13 740-480q0-29 20.56-49.5Q781.13-550 810-550q29 0 49.5 20.5t20.5 49.93q0 28.57-20.5 49.07T809.57-410ZM480-480q-50 0-85-35t-35-85q0-51 35-85.5t85-34.5q51 0 85.5 34.5T600-600q0 50-34.5 85T480-480Z"/></symbol>
+      <symbol id="i-home" viewBox="0 -960 960 960"><path d="M160-180v-390q0-14.25 6.38-27 6.37-12.75 17.62-21l260-195q15.68-12 35.84-12Q500-825 516-813l260 195q11.25 8.25 17.63 21 6.37 12.75 6.37 27v390q0 24.75-17.62 42.37Q764.75-120 740-120H590q-12.75 0-21.37-8.63Q560-137.25 560-150v-220q0-12.75-8.62-21.38Q542.75-400 530-400H430q-12.75 0-21.37 8.62Q400-382.75 400-370v220q0 12.75-8.62 21.37Q382.75-120 370-120H220q-24.75 0-42.37-17.63Q160-155.25 160-180Z"/></symbol>
+      <symbol id="i-hub" viewBox="0 -960 960 960"><path d="M234-40q-48 0-81-33t-33-81q0-48 33-81t81-33q14 0 24.5 2.5T280-258l85-106q-19-23-29-52.5t-5-61.5l-121-41q-15 25-39.5 39T114-466q-48 0-81-33T0-580q0-48 33-81t81-33q48 0 81 33t33 81v4l122 42q18-32 43.5-49t56.5-24v-129q-39-11-61.5-43T366-846q0-48 33-81t81-33q48 0 81 33t33 81q0 35-23 67t-61 43v129q31 7 57 24t44 49l121-42v-4q0-48 33-81t81-33q48 0 81 33t33 81q0 48-33 81t-81 33q-32 0-57-14t-39-39l-121 41q5 32-4.5 61.5T595-364l85 106q11-5 21.5-7.5T726-268q48 0 81 33t33 81q0 48-33 81t-81 33q-48 0-81-33t-33-81q0-20 5.5-36t15.5-31l-85-106q-32 17-68.5 17T411-327l-84 107q10 15 15.5 30.5T348-154q0 48-33 81t-81 33Z"/></symbol>
+      <symbol id="i-image_search" viewBox="0 -960 960 960"><path d="M180-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h183q13 0 21.5 8.5T393-810q0 13-8.5 21.5T363-780H180v600h600v-211q0-13 8.5-21.5T810-421q13 0 21.5 8.5T840-391v211q0 24-18 42t-42 18H180Zm267-182 118-154q5-6 12-6t12 6l117 155q5 8 1 16t-13 8H268q-9 0-13.5-8t1.5-16l86-111q5-6 12-6t12 6l81 110Zm205-246q-70 0-118-48t-48-118q0-70 48-118t118-48q70 0 118 48t48 118q0 28-8 53t-22 46l109 109q9 9 9 21t-9 21q-9 9-21.5 9t-21.5-9L742-575q-21 14-41.5 20.5T652-548Zm0-60q46 0 76-30t30-76q0-46-30-76t-76-30q-46 0-76 30t-30 76q0 46 30 76t76 30Z"/></symbol>
+      <symbol id="i-keyboard" viewBox="0 -960 960 960"><path d="M140-200q-24 0-42-18.5T80-260v-440q0-24 18-42t42-18h680q24 0 42 18t18 42v440q0 23-18 41.5T820-200H140Zm190-125h300q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H330q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm-96.82-250q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Zm124 0q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Zm123 0q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Zm124 0q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Zm123 0q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Zm-494 125q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Zm124 0q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Zm123 0q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Zm124 0q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Zm123 0q12.82 0 21.32-8.68 8.5-8.67 8.5-21.5 0-12.82-8.68-21.32-8.67-8.5-21.5-8.5-12.82 0-21.32 8.68-8.5 8.67-8.5 21.5 0 12.82 8.68 21.32 8.67 8.5 21.5 8.5Z"/></symbol>
+      <symbol id="i-lan" viewBox="0 -960 960 960"><path d="M120-140v-150q0-24.75 17.63-42.38Q155.25-350 180-350h60v-100q0-24.75 17.63-42.38Q275.25-510 300-510h150v-100h-60q-24.75 0-42.37-17.63Q330-645.25 330-670v-150q0-24.75 17.63-42.38Q365.25-880 390-880h180q24.75 0 42.38 17.62Q630-844.75 630-820v150q0 24.75-17.62 42.37Q594.75-610 570-610h-60v100h150q24.75 0 42.38 17.62Q720-474.75 720-450v100h60q24.75 0 42.38 17.62Q840-314.75 840-290v150q0 24.75-17.62 42.37Q804.75-80 780-80H600q-24.75 0-42.37-17.63Q540-115.25 540-140v-150q0-24.75 17.63-42.38Q575.25-350 600-350h60v-100H300v100h60q24.75 0 42.38 17.62Q420-314.75 420-290v150q0 24.75-17.62 42.37Q384.75-80 360-80H180q-24.75 0-42.37-17.63Q120-115.25 120-140Z"/></symbol>
+      <symbol id="i-light_mode" viewBox="0 -960 960 960"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM70-450q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32Q57.25-510 70-510h100q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5H70Zm720 0q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h100q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5H790ZM479.82-760q-12.82 0-21.32-8.63-8.5-8.62-8.5-21.37v-100q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v100q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63Zm0 720Q467-40 458.5-48.63 450-57.25 450-70v-100q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v100q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63ZM240-678l-57-56q-9-9-8.63-21.6.37-12.61 8.53-21.5 8.89-8.9 21.5-8.9 12.6 0 21.6 9l56 57q8 9 8 21t-8 20.5q-8 8.5-20.5 8.5t-21.5-8Zm494 495-56-57q-8-9-8-21.38 0-12.37 8.5-20.62 8.5-9 20.5-9t21 9l57 56q9 9 8.63 21.6-.37 12.61-8.53 21.5-8.89 8.9-21.5 8.9-12.6 0-21.6-9Zm-56-495q-9-9-9-21t9-21l56-57q9-9 21.6-8.63 12.61.37 21.5 8.53 8.9 8.89 8.9 21.5 0 12.6-9 21.6l-57 56q-8 8-20.36 8-12.37 0-21.64-8ZM182.9-182.9q-8.9-8.89-8.9-21.5 0-12.6 9-21.6l57-56q8.8-9 20.9-9 12.1 0 20.71 9 9.39 9 9.39 21t-9 21l-56 57q-9 9-21.6 8.63-12.61-.37-21.5-8.53Z"/></symbol>
+      <symbol id="i-neurology" viewBox="0 -960 960 960"><path d="M575-120q-20 0-35.5-4.5T510-137v-686q14-8 29-12.5t34-4.5q50 0 86 35.5t39 86.5q58 5 100 48.5T840-565q0 23-6 43.5T817-483q11 20 17 42t6 43q0 64-39.5 106.5T702-244q-5 48-41 86t-86 38Zm-190 0q-51 0-86.5-38T258-244q-59-5-98.5-49.5T120-402q0-22 5.5-42.5T142-484q-11-18-16.5-38t-5.5-43q0-60 41.5-103t98.5-50q2-51 38.5-86.5T386-840q19 0 34.5 4.5T450-823v686q-14 8-29.5 12.5T385-120Z"/></symbol>
+      <symbol id="i-person" viewBox="0 -960 960 960"><path d="M480-481q-66 0-108-42t-42-108q0-66 42-108t108-42q66 0 108 42t42 108q0 66-42 108t-108 42ZM160-220v-34q0-38 19-65t49-41q67-30 128.5-45T480-420q62 0 123 15.5T731-360q31 14 50 41t19 65v34q0 25-17.5 42.5T740-160H220q-25 0-42.5-17.5T160-220Z"/></symbol>
+      <symbol id="i-school" viewBox="0 -960 960 960"><path d="M860-313v-252L508-375q-14 8-29 7.5t-29-8.5L88-574q-8-5-11.5-11.53-3.5-6.52-3.5-14.5 0-7.97 3.5-14.47Q80-621 88-626l362-198q6.87-4 14.12-6 7.25-2 14.88-2 7.63 0 14.88 2 7.25 2 14.12 6l396 215q7.62 3.86 11.81 11.19Q920-590.49 920-582v269q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63-8.5-8.62-8.5-21.37ZM450-136 220-262q-14-8-22.5-22.25T189-315v-174l261 143q13.66 8 28.83 8 15.17 0 29.17-8l261-143v174q0 16.5-8.5 30.75T738-262L508-136q-6.87 4-14.12 6-7.25 2-14.88 2-7.63 0-14.88-2-7.25-2-14.12-6Z"/></symbol>
+      <symbol id="i-show_chart" viewBox="0 -960 960 960"><path d="M103-243q-10-10-10-23t10-23l234-234q17-17 42.5-17.5T422-523l118 118 278-312q8-9 20.5-10t21.5 8q8 8 8.5 20t-7.5 21L582-363q-17 20-43 20.5T495-360L380-474 149-243q-10 10-23 10t-23-10Z"/></symbol>
+      <symbol id="i-smart_toy" viewBox="0 -960 960 960"><path d="M147-376q-45 0-76-31.21T40-483q0-44.58 31.21-75.79Q102.42-590 147-590v-123q0-24 18-42t42-18h166q0-45 31.21-76T480-880q44.58 0 75.79 31.21Q587-817.58 587-773h166q24 0 42 18t18 42v123q45 0 76 31.21T920-483q0 44.58-31.21 75.79Q857.58-376 813-376v196q0 24-18 42t-42 18H207q-24 0-42-18t-18-42v-196Zm196.24-100q16.76 0 28.26-11.74 11.5-11.73 11.5-28.5 0-16.76-11.74-28.26-11.73-11.5-28.5-11.5-16.76 0-28.26 11.74-11.5 11.73-11.5 28.5 0 16.76 11.74 28.26 11.73 11.5 28.5 11.5Zm274 0q16.76 0 28.26-11.74 11.5-11.73 11.5-28.5 0-16.76-11.74-28.26-11.73-11.5-28.5-11.5-16.76 0-28.26 11.74-11.5 11.73-11.5 28.5 0 16.76 11.74 28.26 11.73 11.5 28.5 11.5ZM342-285h276q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H342q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Z"/></symbol>
+      <symbol id="i-terminal" viewBox="0 -960 960 960"><path d="M140-160q-24 0-42-18t-18-42v-520q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H140Zm0-60h680v-436H140v436Zm221-218-83-83q-9-9-8.5-21t9.5-21q9-9 21-9t21 9l104 104q9 9 9 21t-9 21L321-313q-9 9-21 9t-21-9q-9-9-9-21t9-21l82-83Zm159 150q-13 0-21.5-8.5T490-318q0-13 8.5-21.5T520-348h160q13 0 21.5 8.5T710-318q0 13-8.5 21.5T680-288H520Z"/></symbol>
+      <symbol id="i-web" viewBox="0 -960 960 960"><path d="M140-160q-24 0-42-18t-18-42v-520q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H140Zm0-60h461v-163H140v163Zm521 0h159v-386H661v386ZM140-443h461v-163H140v163Z"/></symbol>
+      <symbol id="i-work" viewBox="0 -960 960 960"><path d="M140-120q-24 0-42-18t-18-42v-480q0-24 18-42t42-18h180v-100q0-24 18-42t42-18h200q24 0 42 18t18 42v100h180q24 0 42 18t18 42v480q0 24-18 42t-42 18H140Zm240-600h200v-100H380v100Z"/></symbol>
+    </svg>
+
+    <a class="skip" href="#projects">Skip to projects</a>
+    <nav aria-label="Main">
+      <a href="#home"><span class="pill"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg></span>Home</a>
+      <a href="#experience"><span class="pill"><svg class="i" aria-hidden="true"><use href="#i-work"/></svg></span>Experience</a>
+      <a href="#projects"><span class="pill"><svg class="i" aria-hidden="true"><use href="#i-code_blocks"/></svg></span>Projects</a>
+      <a href="#skills"><span class="pill"><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg></span>Skills</a>
+      <a href="#about"><span class="pill"><svg class="i" aria-hidden="true"><use href="#i-person"/></svg></span>About</a>
+    </nav>
+    <button type="button" id="theme"><span class="pill"></span><span class="label">Theme</span></button>
+
+    <main>
+      <section id="home">
+        <div>
+          <div class="art">
+          <svg viewBox="0 0 500 500" role="img" aria-label="The letter S in a scalloped badge, surrounded by smaller shapes for code, networks, AI and robots">
+            <path class="spin" d="M436.0 250.0L433.1 259.6L425.4 268.4L415.6 276.2L407.2 283.4L402.6 290.9L402.8 299.7L406.5 310.1L411.1 321.7L413.3 333.2L411.1 343.0L403.8 349.8L392.7 353.6L380.3 355.5L369.4 357.5L361.7 361.7L357.5 369.4L355.5 380.3L353.6 392.7L349.8 403.8L343.0 411.1L333.2 413.3L321.7 411.1L310.1 406.5L299.7 402.8L290.9 402.6L283.4 407.2L276.2 415.6L268.4 425.4L259.6 433.1L250.0 436.0L240.4 433.1L231.6 425.4L223.8 415.6L216.6 407.2L209.1 402.6L200.3 402.8L189.9 406.5L178.3 411.1L166.8 413.3L157.0 411.1L150.2 403.8L146.4 392.7L144.5 380.3L142.5 369.4L138.3 361.7L130.6 357.5L119.7 355.5L107.3 353.6L96.2 349.8L88.9 343.0L86.7 333.2L88.9 321.7L93.5 310.1L97.2 299.7L97.4 290.9L92.8 283.4L84.4 276.2L74.6 268.4L66.9 259.6L64.0 250.0L66.9 240.4L74.6 231.6L84.4 223.8L92.8 216.6L97.4 209.1L97.2 200.3L93.5 189.9L88.9 178.3L86.7 166.8L88.9 157.0L96.2 150.2L107.3 146.4L119.7 144.5L130.6 142.5L138.3 138.3L142.5 130.6L144.5 119.7L146.4 107.3L150.2 96.2L157.0 88.9L166.8 86.7L178.3 88.9L189.9 93.5L200.3 97.2L209.1 97.4L216.6 92.8L223.8 84.4L231.6 74.6L240.4 66.9L250.0 64.0L259.6 66.9L268.4 74.6L276.2 84.4L283.4 92.8L290.9 97.4L299.7 97.2L310.1 93.5L321.7 88.9L333.2 86.7L343.0 88.9L349.8 96.2L353.6 107.3L355.5 119.7L357.5 130.6L361.7 138.3L369.4 142.5L380.3 144.5L392.7 146.4L403.8 150.2L411.1 157.0L413.3 166.8L411.1 178.3L406.5 189.9L402.8 200.3L402.6 209.1L407.2 216.6L415.6 223.8L425.4 231.6L433.1 240.4Z" fill="var(--primary)"/>
+            <path d="M318 168H226a36 36 0 0 0-36 36v6a36 36 0 0 0 36 36h48a36 36 0 0 1 36 36v14a36 36 0 0 1-36 36H182" fill="none" stroke="var(--on-primary)" stroke-width="30" stroke-linejoin="round" stroke-linecap="round"/>
+            <rect x="10" y="60" width="150" height="92" rx="46" fill="var(--tertiary)"/><svg x="57" y="78" width="56" height="56" fill="var(--surface)"><use href="#i-terminal"/></svg>
+            <path d="M468.0 104.0L468.2 106.5L468.6 109.1L469.3 111.8L470.2 114.7L471.2 117.7L472.2 121.0L473.2 124.4L473.9 128.0L474.4 131.7L474.6 135.5L474.3 139.2L473.5 142.8L472.2 146.2L470.4 149.4L468.1 152.1L465.4 154.4L462.2 156.2L458.8 157.5L455.2 158.3L451.5 158.6L447.7 158.4L444.0 157.9L440.4 157.2L437.0 156.2L433.7 155.2L430.7 154.2L427.8 153.3L425.1 152.6L422.5 152.2L420.0 152.0L417.5 152.2L414.9 152.6L412.2 153.3L409.3 154.2L406.3 155.2L403.0 156.2L399.6 157.2L396.0 157.9L392.3 158.4L388.5 158.6L384.8 158.3L381.2 157.5L377.8 156.2L374.6 154.4L371.9 152.1L369.6 149.4L367.8 146.2L366.5 142.8L365.7 139.2L365.4 135.5L365.6 131.7L366.1 128.0L366.8 124.4L367.8 121.0L368.8 117.7L369.8 114.7L370.7 111.8L371.4 109.1L371.8 106.5L372.0 104.0L371.8 101.5L371.4 98.9L370.7 96.2L369.8 93.3L368.8 90.3L367.8 87.0L366.8 83.6L366.1 80.0L365.6 76.3L365.4 72.5L365.7 68.8L366.5 65.2L367.8 61.8L369.6 58.6L371.9 55.9L374.6 53.6L377.8 51.8L381.2 50.5L384.8 49.7L388.5 49.4L392.3 49.6L396.0 50.1L399.6 50.8L403.0 51.8L406.3 52.8L409.3 53.8L412.2 54.7L414.9 55.4L417.5 55.8L420.0 56.0L422.5 55.8L425.1 55.4L427.8 54.7L430.7 53.8L433.7 52.8L437.0 51.8L440.4 50.8L444.0 50.1L447.7 49.6L451.5 49.4L455.2 49.7L458.8 50.5L462.2 51.8L465.4 53.6L468.1 55.9L470.4 58.6L472.2 61.8L473.5 65.2L474.3 68.8L474.6 72.5L474.4 76.3L473.9 80.0L473.2 83.6L472.2 87.0L471.2 90.3L470.2 93.3L469.3 96.2L468.6 98.9L468.2 101.5Z" fill="var(--surface)"/><svg x="392" y="76" width="56" height="56" fill="var(--primary)"><use href="#i-neurology"/></svg>
+            <rect x="378" y="340" width="112" height="112" rx="34" fill="var(--tertiary-container)"/><svg x="406" y="368" width="56" height="56" fill="var(--on-tertiary-container)"><use href="#i-hub"/></svg>
+            <path d="M150.0 404.0L149.4 407.2L147.7 410.3L145.1 413.1L142.2 415.5L139.2 417.7L136.6 419.8L134.8 422.0L133.8 424.4L133.6 427.2L133.9 430.5L134.4 434.2L134.8 438.0L134.6 441.8L133.7 445.1L131.8 447.8L129.1 449.7L125.8 450.6L122.0 450.8L118.2 450.4L114.5 449.9L111.2 449.6L108.4 449.8L106.0 450.8L103.8 452.6L101.7 455.2L99.5 458.2L97.1 461.1L94.3 463.7L91.2 465.4L88.0 466.0L84.8 465.4L81.7 463.7L78.9 461.1L76.5 458.2L74.3 455.2L72.2 452.6L70.0 450.8L67.6 449.8L64.8 449.6L61.5 449.9L57.8 450.4L54.0 450.8L50.2 450.6L46.9 449.7L44.2 447.8L42.3 445.1L41.4 441.8L41.2 438.0L41.6 434.2L42.1 430.5L42.4 427.2L42.2 424.4L41.2 422.0L39.4 419.8L36.8 417.7L33.8 415.5L30.9 413.1L28.3 410.3L26.6 407.2L26.0 404.0L26.6 400.8L28.3 397.7L30.9 394.9L33.8 392.5L36.8 390.3L39.4 388.2L41.2 386.0L42.2 383.6L42.4 380.8L42.1 377.5L41.6 373.8L41.2 370.0L41.4 366.2L42.3 362.9L44.2 360.2L46.9 358.3L50.2 357.4L54.0 357.2L57.8 357.6L61.5 358.1L64.8 358.4L67.6 358.2L70.0 357.2L72.2 355.4L74.3 352.8L76.5 349.8L78.9 346.9L81.7 344.3L84.8 342.6L88.0 342.0L91.2 342.6L94.3 344.3L97.1 346.9L99.5 349.8L101.7 352.8L103.8 355.4L106.0 357.2L108.4 358.2L111.2 358.4L114.5 358.1L118.2 357.6L122.0 357.2L125.8 357.4L129.1 358.3L131.8 360.2L133.7 362.9L134.6 366.2L134.8 370.0L134.4 373.8L133.9 377.5L133.6 380.8L133.8 383.6L134.8 386.0L136.6 388.2L139.2 390.3L142.2 392.5L145.1 394.9L147.7 397.7L149.4 400.8Z" fill="var(--surface)"/><svg x="60" y="376" width="56" height="56" fill="var(--tertiary)"><use href="#i-smart_toy"/></svg>
+          </svg>
+          </div>
+          <div>
+            <h1>Soujanna Dutta</h1>
+            <p>Engineer at Sage. Full stack developer working with React, Ruby on Rails, Java and Python.</p>
+            <div class="row">
+              <a class="btn filled" href="#projects">See projects</a>
+              <a class="btn tonal" href="https://github.com/soun059"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+              <a class="btn tonal" href="https://www.linkedin.com/in/soun059/"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            </div>
+          </div>
         </div>
-        <nav class="menu">
-            <div class="menu-logo">
-                <div class="logo"></div>
+      </section>
+
+      <section id="experience">
+        <h2>Experience</h2>
+        <ul class="jobs" id="jobs"></ul>
+        <noscript><p>See my experience on <a href="https://www.linkedin.com/in/soun059/">LinkedIn</a>.</p></noscript>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <p>What I build in my own time.</p>
+        <div class="features">
+          <article class="card wide">
+            <div class="media speech" role="img" aria-label="Example: He don't like coffee is corrected to He doesn't like coffee">
+              <p>He <s>don't</s> like coffee.</p>
+              <p>He <b>doesn't</b> like coffee.</p>
             </div>
-            <ul class="menu-nav">
-                <li class="nav-item current">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="about.html" class="nav-link">Who Am I?</a>
-                </li>
-                <li class="nav-item">
-                    <a href="work.html" class="nav-link">All Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#" class="nav-link">Recommendations</a>
-                </li>
+            <div class="text">
+              <h3>Spoken grammar checker</h3>
+              <p>Speak English and see your grammar mistakes, with corrections. The speech stays on your own computer.</p>
+              <span class="tech">Python, Whisper, T5, Docker</span>
+              <a class="btn filled" href="https://github.com/soun059/SpokenLanguageAssessment">View code<svg class="i" aria-hidden="true"><use href="#i-arrow_outward"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media"><img src="image/nas_dashboard.jpg" width="1000" height="625" alt="Server dashboard with service switches and CPU, RAM and disk use"></div>
+            <div class="text">
+              <h3>Oracle NAS server</h3>
+              <p>A private media server on Oracle Cloud's free tier, behind a WireGuard VPN, with a dashboard that works from a phone.</p>
+              <span class="tech">Python, Shell, Docker, WireGuard</span>
+              <a class="btn tonal" href="https://github.com/soun059/oracle-nas-server-setup">View code<svg class="i" aria-hidden="true"><use href="#i-arrow_outward"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media"><img src="image/blob_tracking.jpg" width="768" height="576" alt="Street scene where each pedestrian has a white box, an ID and a line to the centre"></div>
+            <div class="text">
+              <h3>Blob tracking</h3>
+              <p>Finds moving objects in a video or webcam feed, gives each one an ID and draws the result over the footage.</p>
+              <span class="tech">Python, OpenCV</span>
+              <a class="btn tonal" href="https://github.com/soun059/Blob-tracking-Via-python-open-cv">View code<svg class="i" aria-hidden="true"><use href="#i-arrow_outward"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="more">More projects</h3>
+        <div class="chips" id="filters" role="group" aria-label="Filter projects"></div>
+        <ul class="tiles" id="tiles"></ul>
+        <noscript><p>See all projects on <a href="https://github.com/soun059?tab=repositories">GitHub</a>.</p></noscript>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <p>What I use at work and in my own projects.</p>
+        <div class="groups">
+          <div class="group"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-terminal"/></svg></span><h3>Languages</h3><p>Ruby, Java, JavaScript, Python, C++, C</p></div>
+          <div class="group"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-web"/></svg></span><h3>Front end</h3><p>React, Redux, Material UI, Angular, Vue, HTML, CSS</p></div>
+          <div class="group"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-dns"/></svg></span><h3>Back end</h3><p>Ruby on Rails, Spring Boot, Spring MVC, Hibernate, Node.js, Express, MySQL</p></div>
+          <div class="group"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-hub"/></svg></span><h3>DevOps and identity</h3><p>Docker, Linux, Bruno, OpenID Connect (OIDC)</p></div>
+          <div class="group"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-neurology"/></svg></span><h3>AI and data</h3><p>PyTorch, TensorFlow, SciPy, NumPy, OpenCV</p></div>
+          <div class="group"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-groups"/></svg></span><h3>Working with people</h3><p>Project management, leadership, communication</p></div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="about">
+          <div>
+            <img src="image/profile.jpg" width="320" height="320" alt="Soujanna Dutta">
+            <h2 style="margin-top:24px">About me</h2>
+            <p class="lead">I am an avid learner who enjoys front-end work with React, Angular and Vue. I have also built login and payment systems in Node.js, and authentication and data management with Spring and Hibernate in Java. Outside work I run my own media server and join hackathons, mostly on machine learning.</p>
+            <div class="row">
+              <a class="btn filled" href="https://www.linkedin.com/in/soun059/"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg>Connect on LinkedIn</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="sub">Along the way</h3>
+            <ul class="time">
+              <li><b>2026</b><div><h3>Speech, vision and servers</h3><p>The spoken grammar checker, blob tracking and a self-hosted media server.</p></div></li>
+              <li><b>2020</b><div><h3>MayaData hackathon</h3><p>Clustering and visual analysis of COVID-19 data.</p></div></li>
+              <li><b>2019</b><div><h3>Desktop and network apps</h3><p>File sharing, streaming and search tools in C++, Java and Python.</p></div></li>
+              <li><b>2018</b><div><h3>First code on GitHub</h3><p>Linear regression, worked out without an ML library.</p></div></li>
             </ul>
-        </nav>
-    </header>
-
-    <main id="home">
-        <h1 class="heading">
-            <span class="text-name">Soujanna</span> <span class="text-next">Dutta</span>
-        </h1>
-        <h1 class="small-heading">
-            Full Stack Web Developer, C++ Enthusiast, Network Designer, Programmer, AI Enthusiast
-        </h1>
-    <div class="icons">
-        <a href="https://github.com/soun059" >
-            <i class="fab fa-github fa-2x"></i>
-        </a>
-        <a href="https://www.hackerrank.com/soujanna2015new1" >
-            <i class="fab fa-hackerrank fa-2x"></i>
-        </a>
-        <a href="#!" >
-            <i class="fab fa-linkedin fa-2x"></i>
-        </a>
-        <a href="#!" >
-            <i class="fab fa-instagram fa-2x"></i>
-        </a>
-    
-    <h1 class="small-heading">
-            Some of the Projects I am currently working on......
-        </h1>
-    <div class="projects" style="margin-top:20px">
-            <div class="item">
-                <a href="#!">
-                    <img src="image/qt_media_player.png" alt="Project">
-                </a>
-                <h3><font size="3px">Desc:<h2><font size="4px">C++ QT Media App Development</font></h2></font></h3><br>
-                    <p><font size="2px">Tying to learn the most used graphical library for dekstop app development on my fav lang and hoping to produce a media player that can play multiple types of media like mp3, avi, mp4, etc</font></p>
-                <a href="#!" class="btn-light">
-                        <i class="fas fa-eye fa-2x"></i>&nbsp;<font size="2px">Get it on Drive!</font>&nbsp;&nbsp;
-                    </a>
-                    <a href="#!" class="btn-dark">
-                        <i class="fab fa-github fa-2x"></i>&nbsp;<font size="2px">See Progress in Github</font>
-                    </a>
-            </div>
-            <div class="item">
-                    <a href="#!">
-                        <img src="image/media_streaming.jpg" alt="Project">
-                    </a>
-                    <h3><font size="3px">Desc:<h2><font size="4px">Media Streamer Mobile</font></h2></font></h3><br>
-                    <p><font size="2px">A Recommendation given by a teacher for a app that can stream audio or video from a device(server:may be pc or mobile) and the receving streamer will be a mobile device. The server can control the flow of stream, working on runtime streaming process.</font></p>
-                    <a href="#!" class="btn-light">
-                            <i class="fas fa-eye fa-2x"></i>&nbsp;<font size="2px">Get it on Drive!</font>&nbsp;&nbsp;
-                        </a>
-                        <a href="#!" class="btn-dark">
-                            <i class="fab fa-github fa-2x"></i>&nbsp;<font size="2px">See Progress in Github</font>
-                        </a>
-            </div>
-            <div class="item">
-                    <a href="#!">
-                        <img src="image/iamge_recognition.png" alt="Project">
-                    </a>
-                    <h3><font size="3px">Desc:<h2><font size="4px">Python Bi-Gram Image-Recognition Model</font></h2></font></h3><br>
-                    <p><font size="2px">While learning about the Bi-Gram model for the image recognition, will try to aplly for an image recognition software with and without using any predefined library for highest point of accuracy and least execution time.</font></p>
-                    <a href="#!" class="btn-light">
-                            <i class="fas fa-eye fa-2x"></i>&nbsp;<font size="2px">Get it on Drive!</font>&nbsp;&nbsp;
-                        </a>
-                        <a href="#!" class="btn-dark">
-                            <i class="fab fa-github fa-2x"></i>&nbsp;<font size="2px">See Progress in Github</font>
-                        </a>
-                    </div>
-    <script src="js/main.js"></script>
-
+          </div>
+        </div>
+      </section>
     </main>
-    <footer id="main-footer">Copyright &copy; 2019</footer>
 
-</body>
+    <footer>
+      <div>
+        <span>© 2026 Soujanna Dutta</span>
+        <span class="icons">
+          <a href="https://github.com/soun059" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a href="https://www.linkedin.com/in/soun059/" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a href="https://www.hackerrank.com/soujanna2015new1" aria-label="HackerRank"><svg class="i" aria-hidden="true"><use href="#i-hackerrank"/></svg></a>
+        </span>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
 </html>
